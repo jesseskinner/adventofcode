@@ -9,5 +9,5 @@ readline
   })
   .on("close", () => {
     const sorted = Object.entries(numbers).sort((a, b) => b[1] - a[1]);
-    console.log(sorted[0][0] * +sorted[1][0] * sorted[2][0]);
+    console.log(sorted[0][0] * sorted[1][0] * sorted[2][0]);
   });
