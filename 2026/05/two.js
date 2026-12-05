@@ -3,10 +3,6 @@ import readline from "node:readline";
 readline.createInterface(process.stdin).on("line", (buttons) => {
   buttons = buttons.split(" ").map(createButton);
 
-  const combos = buttons.flatMap((b1) =>
-    buttons.flatMap((b2) => buttons.map((b3) => [b1, b2, b3])),
-  );
-
   const numbers = new Set([0]);
 
   while (true) {
